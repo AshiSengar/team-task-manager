@@ -65,25 +65,21 @@ https://your-deployed-link.onrender.com
 - CORS
 
 ---
-
-## 📁 Project Structure
-Team_task_manager/
+```bash
+Team_Task_Manager/
 │
 ├── backend/
-│ ├── controller/
-│ ├── models/
-│ ├── routes/
-│ ├── middleware/
-│ └── index.js
+│   ├── controller/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   └── index.js
 │
 ├── frontend/
-│ ├── src/
-│ ├── components/
-│ ├── store/
-│ └── pages/
-
-
----
+│   ├── src/
+│   │   ├── components/
+│   │   ├── store/
+│   │   └── pages/---
 
 ## ⚙️ Setup Instructions
 
