@@ -63,7 +63,6 @@ https://your-deployed-link.onrender.com
 - JWT Authentication
 - Cookie Parser
 - CORS
-
 ---
 ```bash
 Team_Task_Manager/
@@ -79,12 +78,14 @@ Team_Task_Manager/
 │   ├── src/
 │   │   ├── components/
 │   │   ├── store/
-│   │   └── pages/---
+│   │   └── pages/
+|   |   └── api/
 
-## ⚙️ Setup Instructions
-
+```
+---
 ### 1️⃣ Clone Repository
 ```bash
+## ⚙️ Setup Instructions
 git clone https://github.com/your-username/Team_task_manager.git
 cd Team_task_manager
 ```
