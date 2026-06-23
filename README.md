@@ -85,7 +85,7 @@ Team_Task_Manager/
 ---
 ### 1️⃣ Clone Repository
 ```bash
-## ⚙️ Setup Instructions
+Setup Instructions
 git clone https://github.com/your-username/Team_task_manager.git
 cd Team_task_manager
 ```
